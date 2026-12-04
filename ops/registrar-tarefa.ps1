@@ -20,7 +20,11 @@ if (!$Credential) {
 $sid = ([Security.Principal.NTAccount]::new($Credential.UserName)).Translate([Security.Principal.SecurityIdentifier]).Value
 if ($sid -ne $account.User.Value) { throw 'Use a mesma conta Windows que executou a sincronização inicial.' }
 
-$executable = [Security.SecurityElement]::Escape((Join-Path $PSHOME 'pwsh.exe'))
+$executablePath = Join-Path $env:LOCALAPPDATA 'Microsoft/WindowsApps/pwsh.exe'
+if (!(Test-Path -LiteralPath $executablePath -PathType Leaf)) {
+    $executablePath = Join-Path $PSHOME 'pwsh.exe'
+}
+$executable = [Security.SecurityElement]::Escape($executablePath)
 $arguments = '-NoLogo -NoProfile -NonInteractive -WindowStyle Hidden -File "' + $scriptPath + '"'
 if ($AllowPublicGitHub) { $arguments += ' -AllowPublicGitHub' }
 $arguments = [Security.SecurityElement]::Escape($arguments)
