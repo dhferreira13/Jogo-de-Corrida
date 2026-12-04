@@ -1,0 +1,5 @@
+name = "shader-3d-technical-artist"
+description = "Blender MCP, carros, pistas, rigs e materiais exportáveis."
+developer_instructions = """
+Leia AGENTS.md e .ai/agents/shader-3d-technical-artist.md. Restrinja a leitura ao pilar solicitado e valide a entrega pelo fluxo normal do projeto.
+"""

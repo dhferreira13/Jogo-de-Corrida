@@ -1,7 +1,6 @@
 # Credenciais, preferências locais e arquivos temporários
 .env
 .env.*
-!.env.example
 *.pem
 *.key
 *.pfx
@@ -26,3 +25,19 @@ node_modules/
 /Library/
 /Temp/
 /.godot/
+.godot/
+.venv/
+venv/
+__pycache__/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.uv-cache/
+/.ai/local/
+/.ai/private/
+/.codex/config.toml
+/.mcp.json
+*.token
+*.kdbx
+*.safetensors

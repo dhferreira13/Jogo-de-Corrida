@@ -3,6 +3,7 @@
 param(
     [switch]$Initialize,
     [switch]$DryRun,
+    [switch]$Maintenance,
     [switch]$AllowPublicGitHub,
     [ValidateRange(1, 100)][int]$MaxDeletePercent = 20,
     [ValidateRange(1, 100000)][int]$MaxGitDeletes = 25
@@ -55,6 +56,7 @@ function Save-Changes {
     Invoke-Git @('add', '-A') | Out-Null
     Assert-GitDeletes @('--cached', 'HEAD') 'HEAD'
     if (@(Invoke-Git @('diff', '--cached', '--name-only') -Quiet).Count -gt 0) {
+        Invoke-Checked $gitleaks @('git', '--staged', '--redact=100', '--no-banner', $root) -Quiet | Out-Null
         Invoke-Git @('commit', '-m', "chore(sync): atualização automática Drive/Local [$stamp]") | Out-Null
     }
 }
@@ -103,6 +105,10 @@ try {
     }
 
     Write-Log "Início. Inicialização=$Initialize Simulação=$DryRun"
+    if ((Test-Path -LiteralPath (Join-Path $state 'maintenance')) -and !$Maintenance) {
+        Write-Log 'Ciclo adiado por manutenção local.'
+        exit 0
+    }
     if ((Invoke-Git @('branch', '--show-current') -Quiet) -ne 'main') { throw 'Selecione a branch main.' }
     foreach ($operation in @('rebase-merge', 'rebase-apply', 'MERGE_HEAD', 'CHERRY_PICK_HEAD', 'REVERT_HEAD', 'sequencer')) {
         if (Test-Path -LiteralPath (Join-Path $root ".git/$operation")) {
@@ -147,6 +153,9 @@ try {
         exit 0
     }
 
+    $gitleaks = (Get-Command gitleaks.exe -ErrorAction SilentlyContinue).Source
+    if (!$gitleaks) { throw 'Instale Gitleaks antes de sincronizar com os destinos públicos.' }
+    Invoke-Checked $gitleaks @('dir', '--redact=100', '--no-banner', '--max-archive-depth=1', $assets) -Quiet | Out-Null
     Invoke-Git @('lfs', 'version') -Quiet | Out-Null
     Invoke-Git @('fetch', 'origin', 'main') | Out-Null
     $base = Invoke-Git @('merge-base', 'HEAD', 'origin/main') -Quiet
@@ -163,6 +172,7 @@ try {
         Invoke-DriveSync
         Save-Changes
     }
+    Invoke-Checked $gitleaks @('git', '--redact=100', '--no-banner', '--log-opts=origin/main..HEAD', $root) -Quiet | Out-Null
     Invoke-Git @('push', 'origin', 'main') | Out-Null
     Write-Log 'Sincronização concluída.'
 } catch {

@@ -1,0 +1,5 @@
+name = "token-optimizer"
+description = "Contexto, busca estrutural e verificação de custo."
+developer_instructions = """
+Leia AGENTS.md e .ai/agents/token-optimizer.md. Restrinja a leitura ao pilar solicitado e valide a entrega pelo fluxo normal do projeto.
+"""
