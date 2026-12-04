@@ -53,12 +53,14 @@ O Canva é a fonte oficial de Concept Art, direção de arte e revisões visuais
 
 | Pasta | Inventário conferido pelo conector em 04/12/2026 |
 |---|---|
-| `Concept Personagens` | Dominik Szoboszlai P07, Joey Ramone (dois designs com o mesmo título), Michael Myers, Homem sem Nome, Michael Jordan, Sonic, Johnny Lawrence e Karl Marx. |
+| `Concept Personagens` | 10 fichas R02 em revisão. Materiais anteriores preservados como histórico. |
 | `Concept Personagens/Versões anteriores` | John Cena P09, Michael Myers P08, Johnny Lawrence, Batman — Revisão visual, Homem-Aranha — Revisão visual e Revisão visual Szoboszlai. |
-| `Concept Veículos` | 20 pranchas R01 de turnaround e pilotagem em revisão. |
-| `Concept Pistas` | 10 pranchas R01 de circuito em revisão. |
+| `Concept Veículos` | 20 pranchas de turnaround e pilotagem R02 em revisão. Materiais anteriores preservados como histórico. |
+| `Concept Pistas` | 10 pranchas de circuito R02 em revisão. Materiais anteriores preservados como histórico. |
 
 Antes de criar ou adaptar um personagem, veículo ou pista, leia o manifesto e abra a pasta da categoria no Canva. Use `list-folder-items` no conector e abra o design correspondente para confirmar a versão, inclusive quando houver títulos iguais. Use `Versões anteriores` para comparar revisões ou recuperar uma versão solicitada. A presença no catálogo indica disponibilidade como referência e a aprovação para produção deve ser registrada no brief. Quando o conector estiver indisponível, use a pasta no editor Canva com a conta conectada ou uma referência aprovada já exportada. Registre no brief quando a versão atual ficar sem confirmação.
+
+Para estudos fotográficos R02, use assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos e a ficha FONTES.md do ID.
 
 Registre no brief o título, a pasta, o código quando conhecido, a revisão escolhida e os elementos visuais que orientam a entrega. No Blender MCP, use a referência para conferir silhueta, proporções, materiais ou traçado conforme a categoria. Valide a exportação em `.ai/local/` e a importação na engine antes de promover o asset. Mantenha cenas, scripts e shaders da engine em `src/`.
 

@@ -35,6 +35,96 @@
         },
         {
           "titulo": "Karl Marx"
+        },
+        {
+          "titulo": "p01-clint-eastwood-ficha-r02",
+          "codigo_roster": "P01",
+          "revisao": "R02",
+          "papel": "ficha",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P01/FONTES.md",
+          "referencia_anterior": "Homem sem Nome · pasta atual · P01 no arquivo antigo. Figurino de faroeste reaproveitado sob a denominação Clint Eastwood."
+        },
+        {
+          "titulo": "p02-neo-ficha-r02",
+          "codigo_roster": "P02",
+          "revisao": "R02",
+          "papel": "ficha",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P02/FONTES.md",
+          "referencia_anterior": "Sem ficha anterior de Neo na pasta principal ou no histórico listado. R02 usa retrato do intérprete e silhueta de casaco/óculos."
+        },
+        {
+          "titulo": "p03-batman-ficha-r02",
+          "codigo_roster": "P03",
+          "revisao": "R02",
+          "papel": "ficha",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P03/FONTES.md",
+          "referencia_anterior": "Batman — Revisão visual · Versões anteriores · página sem texto de arte disponível. R02 usa fotografia de cosplay como estudo."
+        },
+        {
+          "titulo": "p04-johnny-lawrence-ficha-r02",
+          "codigo_roster": "P04",
+          "revisao": "R02",
+          "papel": "ficha",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P04/FONTES.md",
+          "referencia_anterior": "Johnny Lawrence · pasta atual · comparação com o P04 histórico. Faixa e silhueta de dojo."
+        },
+        {
+          "titulo": "p05-joey-ramone-ficha-r02",
+          "codigo_roster": "P05",
+          "revisao": "R02",
+          "papel": "ficha",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P05/FONTES.md",
+          "referencia_anterior": "Joey Ramone · pasta atual · turnaround modificado mais recentemente entre dois títulos iguais. Cabelo comprido e jaqueta escura."
+        },
+        {
+          "titulo": "p06-dominik-szoboszlai-ficha-r02",
+          "codigo_roster": "P06",
+          "revisao": "R02",
+          "papel": "ficha",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P06/FONTES.md",
+          "referencia_anterior": "Dominik Szoboszlai P07 · pasta atual · comparar Revisão visual Szoboszlai. Cabelo escuro preso e camisa esportiva. Roster R02 usa P06."
+        },
+        {
+          "titulo": "p07-michael-myers-ficha-r02",
+          "codigo_roster": "P07",
+          "revisao": "R02",
+          "papel": "ficha",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P07/FONTES.md",
+          "referencia_anterior": "Michael Myers · pasta atual · comparado a Michael Myers P08 no histórico. Máscara clara e macacão. Roster R02 usa P07."
+        },
+        {
+          "titulo": "p08-sonic-ficha-r02",
+          "codigo_roster": "P08",
+          "revisao": "R02",
+          "papel": "ficha",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P08/FONTES.md",
+          "referencia_anterior": "Sonic · pasta atual · silhueta em A e leitura dos espinhos. O circuito R02 tem traçado próprio."
+        },
+        {
+          "titulo": "p09-michael-jordan-ficha-r02",
+          "codigo_roster": "P09",
+          "revisao": "R02",
+          "papel": "ficha",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P09/FONTES.md",
+          "referencia_anterior": "Michael Jordan · pasta atual · uniforme de basquete e proporções coerentes."
+        },
+        {
+          "titulo": "p10-karl-marx-ficha-r02",
+          "codigo_roster": "P10",
+          "revisao": "R02",
+          "papel": "ficha",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P10/FONTES.md",
+          "referencia_anterior": "Karl Marx · pasta atual · referência frontal, casaco e barba."
         }
       ],
       "subpastas": [
@@ -78,140 +168,300 @@
           "codigo_roster": "P01",
           "revisao": "R01",
           "papel": "turnaround",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p01-trilho-seco-pilotagem-r01",
           "codigo_roster": "P01",
           "revisao": "R01",
           "papel": "pilotagem",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p02-vetor-nulo-turnaround-r01",
           "codigo_roster": "P02",
           "revisao": "R01",
           "papel": "turnaround",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p02-vetor-nulo-pilotagem-r01",
           "codigo_roster": "P02",
           "revisao": "R01",
           "papel": "pilotagem",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p03-vigilia-turnaround-r01",
           "codigo_roster": "P03",
           "revisao": "R01",
           "papel": "turnaround",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p03-vigilia-pilotagem-r01",
           "codigo_roster": "P03",
           "revisao": "R01",
           "papel": "pilotagem",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p04-faixa-alta-turnaround-r01",
           "codigo_roster": "P04",
           "revisao": "R01",
           "papel": "turnaround",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p04-faixa-alta-pilotagem-r01",
           "codigo_roster": "P04",
           "revisao": "R01",
           "papel": "pilotagem",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p05-ruido-77-turnaround-r01",
           "codigo_roster": "P05",
           "revisao": "R01",
           "papel": "turnaround",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p05-ruido-77-pilotagem-r01",
           "codigo_roster": "P05",
           "revisao": "R01",
           "papel": "pilotagem",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p06-passe-longo-turnaround-r01",
           "codigo_roster": "P06",
           "revisao": "R01",
           "papel": "turnaround",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p06-passe-longo-pilotagem-r01",
           "codigo_roster": "P06",
           "revisao": "R01",
           "papel": "pilotagem",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p07-vespera-31-turnaround-r01",
           "codigo_roster": "P07",
           "revisao": "R01",
           "papel": "turnaround",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p07-vespera-31-pilotagem-r01",
           "codigo_roster": "P07",
           "revisao": "R01",
           "papel": "pilotagem",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p08-rajada-azul-turnaround-r01",
           "codigo_roster": "P08",
           "revisao": "R01",
           "papel": "turnaround",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p08-rajada-azul-pilotagem-r01",
           "codigo_roster": "P08",
           "revisao": "R01",
           "papel": "pilotagem",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p09-ultimo-quarto-turnaround-r01",
           "codigo_roster": "P09",
           "revisao": "R01",
           "papel": "turnaround",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p09-ultimo-quarto-pilotagem-r01",
           "codigo_roster": "P09",
           "revisao": "R01",
           "papel": "pilotagem",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p10-prensa-48-turnaround-r01",
           "codigo_roster": "P10",
           "revisao": "R01",
           "papel": "turnaround",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p10-prensa-48-pilotagem-r01",
           "codigo_roster": "P10",
           "revisao": "R01",
           "papel": "pilotagem",
-          "estado": "em_revisao"
+          "estado": "historico"
+        },
+        {
+          "titulo": "p01-cavalo-turnaround-r02",
+          "codigo_roster": "P01",
+          "revisao": "R02",
+          "papel": "turnaround",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P01/FONTES.md"
+        },
+        {
+          "titulo": "p01-cavalo-pilotagem-r02",
+          "codigo_roster": "P01",
+          "revisao": "R02",
+          "papel": "pilotagem",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P01/FONTES.md"
+        },
+        {
+          "titulo": "p02-moto-turnaround-r02",
+          "codigo_roster": "P02",
+          "revisao": "R02",
+          "papel": "turnaround",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P02/FONTES.md"
+        },
+        {
+          "titulo": "p02-moto-pilotagem-r02",
+          "codigo_roster": "P02",
+          "revisao": "R02",
+          "papel": "pilotagem",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P02/FONTES.md"
+        },
+        {
+          "titulo": "p03-batmovel-turnaround-r02",
+          "codigo_roster": "P03",
+          "revisao": "R02",
+          "papel": "turnaround",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P03/FONTES.md"
+        },
+        {
+          "titulo": "p03-batmovel-pilotagem-r02",
+          "codigo_roster": "P03",
+          "revisao": "R02",
+          "papel": "pilotagem",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P03/FONTES.md"
+        },
+        {
+          "titulo": "p04-cobra-kai-movel-turnaround-r02",
+          "codigo_roster": "P04",
+          "revisao": "R02",
+          "papel": "turnaround",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P04/FONTES.md"
+        },
+        {
+          "titulo": "p04-cobra-kai-movel-pilotagem-r02",
+          "codigo_roster": "P04",
+          "revisao": "R02",
+          "papel": "pilotagem",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P04/FONTES.md"
+        },
+        {
+          "titulo": "p05-conversivel-classico-turnaround-r02",
+          "codigo_roster": "P05",
+          "revisao": "R02",
+          "papel": "turnaround",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P05/FONTES.md"
+        },
+        {
+          "titulo": "p05-conversivel-classico-pilotagem-r02",
+          "codigo_roster": "P05",
+          "revisao": "R02",
+          "papel": "pilotagem",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P05/FONTES.md"
+        },
+        {
+          "titulo": "p06-mercedes-turnaround-r02",
+          "codigo_roster": "P06",
+          "revisao": "R02",
+          "papel": "turnaround",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P06/FONTES.md"
+        },
+        {
+          "titulo": "p06-mercedes-pilotagem-r02",
+          "codigo_roster": "P06",
+          "revisao": "R02",
+          "papel": "pilotagem",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P06/FONTES.md"
+        },
+        {
+          "titulo": "p07-carro-abobora-turnaround-r02",
+          "codigo_roster": "P07",
+          "revisao": "R02",
+          "papel": "turnaround",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P07/FONTES.md"
+        },
+        {
+          "titulo": "p07-carro-abobora-pilotagem-r02",
+          "codigo_roster": "P07",
+          "revisao": "R02",
+          "papel": "pilotagem",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P07/FONTES.md"
+        },
+        {
+          "titulo": "p08-sonic-movel-turnaround-r02",
+          "codigo_roster": "P08",
+          "revisao": "R02",
+          "papel": "turnaround",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P08/FONTES.md"
+        },
+        {
+          "titulo": "p08-sonic-movel-pilotagem-r02",
+          "codigo_roster": "P08",
+          "revisao": "R02",
+          "papel": "pilotagem",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P08/FONTES.md"
+        },
+        {
+          "titulo": "p09-jordan-movel-turnaround-r02",
+          "codigo_roster": "P09",
+          "revisao": "R02",
+          "papel": "turnaround",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P09/FONTES.md"
+        },
+        {
+          "titulo": "p09-jordan-movel-pilotagem-r02",
+          "codigo_roster": "P09",
+          "revisao": "R02",
+          "papel": "pilotagem",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P09/FONTES.md"
+        },
+        {
+          "titulo": "p10-ford-model-t-turnaround-r02",
+          "codigo_roster": "P10",
+          "revisao": "R02",
+          "papel": "turnaround",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P10/FONTES.md"
+        },
+        {
+          "titulo": "p10-ford-model-t-pilotagem-r02",
+          "codigo_roster": "P10",
+          "revisao": "R02",
+          "papel": "pilotagem",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P10/FONTES.md"
         }
       ]
     },
@@ -225,72 +475,154 @@
           "codigo_roster": "P01",
           "revisao": "R01",
           "papel": "pista",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p02-anel-de-latencia-pista-r01",
           "codigo_roster": "P02",
           "revisao": "R01",
           "papel": "pista",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p03-cais-da-vigilia-pista-r01",
           "codigo_roster": "P03",
           "revisao": "R01",
           "papel": "pista",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p04-volta-do-tatame-pista-r01",
           "codigo_roster": "P04",
           "revisao": "R01",
           "papel": "pista",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p05-quarteirao-do-ruido-pista-r01",
           "codigo_roster": "P05",
           "revisao": "R01",
           "papel": "pista",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p06-volta-da-meia-lua-pista-r01",
           "codigo_roster": "P06",
           "revisao": "R01",
           "papel": "pista",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p07-alameda-da-vespera-pista-r01",
           "codigo_roster": "P07",
           "revisao": "R01",
           "papel": "pista",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p08-falesias-do-vento-pista-r01",
           "codigo_roster": "P08",
           "revisao": "R01",
           "papel": "pista",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p09-anel-do-garrafao-pista-r01",
           "codigo_roster": "P09",
           "revisao": "R01",
           "papel": "pista",
-          "estado": "em_revisao"
+          "estado": "historico"
         },
         {
           "titulo": "p10-volta-da-fundicao-pista-r01",
           "codigo_roster": "P10",
           "revisao": "R01",
           "papel": "pista",
-          "estado": "em_revisao"
+          "estado": "historico"
+        },
+        {
+          "titulo": "p01-faroeste-pista-r02",
+          "codigo_roster": "P01",
+          "revisao": "R02",
+          "papel": "pista",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P01/FONTES.md"
+        },
+        {
+          "titulo": "p02-cidade-futurista-pista-r02",
+          "codigo_roster": "P02",
+          "revisao": "R02",
+          "papel": "pista",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P02/FONTES.md"
+        },
+        {
+          "titulo": "p03-gotham-pista-r02",
+          "codigo_roster": "P03",
+          "revisao": "R02",
+          "papel": "pista",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P03/FONTES.md"
+        },
+        {
+          "titulo": "p04-all-valley-california-pista-r02",
+          "codigo_roster": "P04",
+          "revisao": "R02",
+          "papel": "pista",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P04/FONTES.md"
+        },
+        {
+          "titulo": "p05-nova-york-pista-r02",
+          "codigo_roster": "P05",
+          "revisao": "R02",
+          "papel": "pista",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P05/FONTES.md"
+        },
+        {
+          "titulo": "p06-anfield-pista-r02",
+          "codigo_roster": "P06",
+          "revisao": "R02",
+          "papel": "pista",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P06/FONTES.md"
+        },
+        {
+          "titulo": "p07-haddonfield-pista-r02",
+          "codigo_roster": "P07",
+          "revisao": "R02",
+          "papel": "pista",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P07/FONTES.md"
+        },
+        {
+          "titulo": "p08-green-hill-zone-pista-r02",
+          "codigo_roster": "P08",
+          "revisao": "R02",
+          "papel": "pista",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P08/FONTES.md"
+        },
+        {
+          "titulo": "p09-chicago-pista-r02",
+          "codigo_roster": "P09",
+          "revisao": "R02",
+          "papel": "pista",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P09/FONTES.md"
+        },
+        {
+          "titulo": "p10-urss-china-cuba-pista-r02",
+          "codigo_roster": "P10",
+          "revisao": "R02",
+          "papel": "pista",
+          "estado": "em_revisao",
+          "referencias": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/P10/FONTES.md"
         }
       ]
     }
-  ]
+  ],
+  "revisao_de_producao": "R02",
+  "referencias_fotograficas": "assets/drive/Concept/Referências Visuais/Referências Visuais - Fotos/"
 }
