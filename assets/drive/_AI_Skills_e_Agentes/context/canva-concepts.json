@@ -1,0 +1,84 @@
+{
+  "versao": 1,
+  "projeto": "Jogo de Corrida",
+  "fonte": "Canva",
+  "url_raiz": "https://www.canva.com/folder/FAHcfrMtg-U",
+  "inventario_verificado_em": "2026-12-04",
+  "pastas": [
+    {
+      "nome": "Concept Personagens",
+      "destino_asset": "assets/drive/Personagens/",
+      "destino_referencia": "assets/drive/Concept/",
+      "designs": [
+        {
+          "titulo": "Dominik Szoboszlai P07",
+          "codigo_canva": "P07"
+        },
+        {
+          "titulo": "Joey Ramone",
+          "quantidade": 2
+        },
+        {
+          "titulo": "Michael Myers"
+        },
+        {
+          "titulo": "Homem sem Nome"
+        },
+        {
+          "titulo": "Michael Jordan"
+        },
+        {
+          "titulo": "Sonic"
+        },
+        {
+          "titulo": "Johnny Lawrence"
+        },
+        {
+          "titulo": "Karl Marx"
+        }
+      ],
+      "subpastas": [
+        {
+          "nome": "Versões anteriores",
+          "designs": [
+            {
+              "titulo": "John Cena P09",
+              "codigo_canva": "P09"
+            },
+            {
+              "titulo": "Michael Myers P08",
+              "codigo_canva": "P08"
+            },
+            {
+              "titulo": "Johnny Lawrence"
+            },
+            {
+              "titulo": "Batman — Revisão visual",
+              "tipo": "revisao_visual"
+            },
+            {
+              "titulo": "Homem-Aranha — Revisão visual",
+              "tipo": "revisao_visual"
+            },
+            {
+              "titulo": "Revisão visual Szoboszlai",
+              "tipo": "revisao_visual"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Concept Veículos",
+      "destino_asset": "assets/drive/Carros/",
+      "destino_referencia": "assets/drive/Concept/",
+      "designs": []
+    },
+    {
+      "nome": "Concept Pistas",
+      "destino_asset": "assets/drive/Pistas/",
+      "destino_referencia": "assets/drive/Concept/",
+      "designs": []
+    }
+  ]
+}

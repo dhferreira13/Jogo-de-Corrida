@@ -6,6 +6,9 @@ $target = Join-Path $drive '_AI_Skills_e_Agentes'
 $manual = 'CONTEXTO-FERRAMENTAS-E-SKILLS.md'
 New-Item -ItemType Directory -Path $target -Force | Out-Null
 Copy-Item -LiteralPath (Join-Path $root $manual) -Destination (Join-Path $drive $manual) -Force
+$context = Join-Path $target 'context'
+New-Item -ItemType Directory -Path $context -Force | Out-Null
+Copy-Item -LiteralPath (Join-Path $root '.ai/context/canva-concepts.json') -Destination $context -Force
 foreach ($name in 'skills', 'agents', 'vendor') {
     $source = Join-Path $root ".ai/$name"
     foreach ($file in Get-ChildItem -LiteralPath $source -Recurse -File) {

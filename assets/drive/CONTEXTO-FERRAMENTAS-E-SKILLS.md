@@ -47,6 +47,33 @@ Os arquivos em `.ai/vendor/` estão para consulta e carregam as licenças origin
 - [music-composition](https://github.com/SJY051/music-composition) e [AI Producer Hub](https://github.com/sandraschi/ai-producer-hub) são alternativas de estudo. A rota instalada é composição assistida, SongForge MCP quando houver backend, ElevenLabs quando disponível e processamento offline com FFmpeg. [SongForge](https://github.com/xDarkzx/SongForge-MCP/tree/47d9b3c4340dd511516d02c0172d2d6950287c3a)
 - [api-skills](https://github.com/topics/api-skills), [explainer-video](https://github.com/topics/explainer-video), [ai-music-generation](https://github.com/topics/ai-music-generation), [lyric-writer](https://github.com/topics/lyric-writer), [reduce-token-usage](https://github.com/topics/reduce-token-usage) e [token-efficiency](https://github.com/topics/token-efficiency) são índices de descoberta. O [relato do r/brdev](https://www.reddit.com/r/brdev/comments/1slrer5/skill_para_economizar_tokens_no_claude_code/) complementa a motivação. Os limites de escrita foram confirmados no próprio Token-Saver.
 
+## Canva e direção de arte
+
+O Canva é a fonte oficial de Concept Art, direção de arte e revisões visuais. O manifesto canônico fica em `.ai/context/canva-concepts.json` no Git e seu espelho em `_AI_Skills_e_Agentes/context/canva-concepts.json` no Drive. [Pasta raiz do Canva](https://www.canva.com/folder/FAHcfrMtg-U)
+
+| Pasta | Inventário conferido pelo conector em 04/12/2026 |
+|---|---|
+| `Concept Personagens` | Dominik Szoboszlai P07, Joey Ramone (dois designs com o mesmo título), Michael Myers, Homem sem Nome, Michael Jordan, Sonic, Johnny Lawrence e Karl Marx. |
+| `Concept Personagens/Versões anteriores` | John Cena P09, Michael Myers P08, Johnny Lawrence, Batman — Revisão visual, Homem-Aranha — Revisão visual e Revisão visual Szoboszlai. |
+| `Concept Veículos` | Nenhum item listado. |
+| `Concept Pistas` | Nenhum item listado. |
+
+Antes de criar ou adaptar um personagem, veículo ou pista, leia o manifesto e abra a pasta da categoria no Canva. Use `list-folder-items` no conector e abra o design correspondente para confirmar a versão, inclusive quando houver títulos iguais. Use `Versões anteriores` para comparar revisões ou recuperar uma versão solicitada. A presença no catálogo indica disponibilidade como referência e a aprovação para produção deve ser registrada no brief. Quando o conector estiver indisponível, use a pasta no editor Canva com a conta conectada ou uma referência aprovada já exportada. Registre no brief quando a versão atual ficar sem confirmação.
+
+Registre no brief o título, a pasta, o código quando conhecido, a revisão escolhida e os elementos visuais que orientam a entrega. No Blender MCP, use a referência para conferir silhueta, proporções, materiais ou traçado conforme a categoria. Valide a exportação em `.ai/local/` e a importação na engine antes de promover o asset. Mantenha cenas, scripts e shaders da engine em `src/`.
+
+| Categoria no Canva | Referência visual aprovada | Asset final aprovado |
+|---|---|---|
+| `Concept Personagens` | `assets/drive/Concept/personagens/` | `assets/drive/Personagens/` |
+| `Concept Veículos` | `assets/drive/Concept/veiculos/` | `assets/drive/Carros/` |
+| `Concept Pistas` | `assets/drive/Concept/pistas/` | `assets/drive/Pistas/` |
+
+Para novos arquivos, use `<codigo>-<nome>-<papel>-rNN.<ext>` com código quando conhecido (omita o prefixo quando ausente), nome em minúsculas sem acentos, papel como `concept` ou `modelo` e revisão de dois dígitos. Exemplo `p07-dominik-szoboszlai-concept-r01.png`. Preserve os nomes dos arquivos existentes.
+
+O Canva é consultado sob demanda. O rclone sincroniza o espelho `assets/drive/` com o Google Drive. Para levar uma referência do Canva ao espelho, exporte manualmente pelo editor ou com o conector quando a exportação estiver disponível. Use `.ai/local/` para revisão e mova somente a versão aprovada para `assets/drive/Concept/`. Como o GitHub é público, mantenha imagens restritas, links privados de designs, URLs de download assinadas e credenciais fora dos caminhos versionados e sincronizados.
+
+Ao verificar alterações no Canva, atualize o manifesto canônico, a data da conferência e a tabela deste manual se o inventário tiver mudado. Rode `pwsh -File .ai/tools/espelhar-manuais.ps1` para atualizar as cópias locais do Drive. O ciclo existente de `sync-projeto.ps1` propaga os arquivos elegíveis ao Drive e ao GitHub.
+
 ## Quando e como usar
 
 | Tarefa | Ação | Aceite |

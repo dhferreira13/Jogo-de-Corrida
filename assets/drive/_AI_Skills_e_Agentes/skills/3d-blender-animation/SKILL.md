@@ -5,6 +5,8 @@ description: Modela carros, pistas e personagens pelo Blender MCP existente, com
 
 # Assets no Blender MCP
 
+Antes de criar ou adaptar personagens, veículos ou pistas, consulte `.ai/context/canva-concepts.json` e a pasta correspondente no Canva. Registre no brief a versão visual escolhida e siga a seção Canva e direção de arte do manual para nomes e destinos.
+
 1. Acione `blender.get_scene_info` conforme o catálogo da sessão. Para editar, use a ferramenta existente de execução de código Blender. Confira a cena, a coleção e o projeto ativo antes de mutações. Use coleção de trabalho dedicada, nomes prefixados e caminhos absolutos construídos com `pathlib`.
 2. Carros: origem do chassi, quatro pivôs coerentes, eixos convencionados com a engine, rodas independentes, UVs e colisão simplificada. Para pista: curvas, largura, grid, barreiras e colisão. Para personagens: armature, pesos normalizados, deformação em poses extremas e ações explícitas.
 3. Trabalhe em metros. Faça blockout, checagem de geometria, UV/PBR, LOD, pivôs e teste de playback. Materiais procedurais precisam de bake quando quedas de compatibilidade no importador impedirem o resultado esperado.
