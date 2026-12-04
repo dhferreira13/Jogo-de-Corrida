@@ -73,6 +73,13 @@ Os arquivos em `.ai/vendor/` estão para consulta e carregam as licenças origin
 - Gitleaks detectou uma credencial fictícia em um teste isolado. A inspeção das alterações em stage e do histórico examinável não encontrou correspondências.
 - A economia de tokens depende da sessão e só pode ser quantificada com medições comparáveis.
 
+Para repetir a checagem dos MCPs de linha de comando:
+
+```powershell
+uv sync --project .ai/tools --locked --python 3.11
+uv run --project .ai/tools --locked python .ai/tools/verificar-mcps.py
+```
+
 ## Credenciais opcionais
 
 | Nome | Onde inserir |

@@ -17,7 +17,7 @@ Os perfis compartilháveis estão em `.ai/agents/`. O Codex descobre os TOMLs em
 |---|---|
 | Blender 5.3 / `blender` | Aplicativo do Windows com add-on MCP de protocolo 18. O cadastro original do cliente foi preservado. O add-on local conecta pela porta 9876. `.ai/tools/blender_export.py` valida seleção e exporta arquivos. Se o Blender estiver fechado, abra-o e confira o painel MCP na Viewport. |
 | `corrida-audio` | MCP stdio com `audio_info`. Código `.ai/tools/audio_mcp.py`, SDK MCP 1.30.0 travado em `.ai/tools/uv.lock`, cópia executável em `%LOCALAPPDATA%/JogoDeCorridaAI/corrida-audio/`. Limita leitura a áudio em `assets/drive/` ou `.ai/local/`. |
-| `corrida-songforge` | SongForge MCP 0.5.0, instalado com uv da revisão `47d9b3c4340dd511516d02c0172d2d6950287c3a`. Python 3.11 e NumPy 1.26.4 mantêm compatibilidade com o TensorFlow do pacote. A estação tem AMD Radeon e o instalador upstream é orientado a NVIDIA. O backend ACE-Step e os pesos ainda precisam de implantação e teste para geração. |
+| `corrida-songforge` | SongForge MCP 0.5.0, instalado com uv da revisão `47d9b3c4340dd511516d02c0172d2d6950287c3a`. Python 3.11, NumPy 1.26.4 e setuptools 80.9.0 mantêm compatibilidade com TensorFlow e a transcrição MIDI do pacote. A estação tem AMD Radeon e o instalador upstream é orientado a NVIDIA. O backend ACE-Step e os pesos ainda precisam de implantação e teste para geração. |
 | ElevenLabs | Conector já presente no cliente, quando disponível. Consulte o catálogo efetivo antes de pedir Music ou SFX. As referências oficiais para uso via API estão em `.ai/vendor/elevenlabs/`. |
 | Token-Saver | CLI 3.0.0 em `%USERPROFILE%/.local/bin/token-saver.exe`, pacote Windows AMD64 conferido por SHA-256. A skill nativa foi instalada em `%USERPROFILE%/.agents/skills/token-saver/`. No Codex, o adaptador faz auditoria e instalação de skill. As regras do projeto estão ativas via `AGENTS.md`. A auditoria local fica em `%LOCALAPPDATA%/JogoDeCorridaAI/token-saver-audit.json`. |
 | jcodemunch, context-mode, Headroom e sqz | MCPs de contexto pré-existentes. O índice local de jcodemunch usa busca estrutural com assets e cópias de referência excluídos. sqz e Headroom responderam em chamadas diretas. O proxy de Headroom estava indisponível e context-mode não identificou o agente da sessão, embora o servidor responda ao handshake. |
@@ -72,6 +72,13 @@ Os arquivos em `.ai/vendor/` estão para consulta e carregam as licenças origin
 - `corrida-audio` respondeu e analisou um WAV de 48 kHz com o ffprobe. O índice AST inicial registrou os arquivos de ferramenta sem solicitar resumos de modelos externos.
 - Gitleaks detectou uma credencial fictícia em um teste isolado. A inspeção das alterações em stage e do histórico examinável não encontrou correspondências.
 - A economia de tokens depende da sessão e só pode ser quantificada com medições comparáveis.
+
+Para repetir a checagem dos MCPs de linha de comando:
+
+```powershell
+uv sync --project .ai/tools --locked --python 3.11
+uv run --project .ai/tools --locked python .ai/tools/verificar-mcps.py
+```
 
 ## Credenciais opcionais
 
