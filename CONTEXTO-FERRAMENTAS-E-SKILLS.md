@@ -55,8 +55,8 @@ O Canva é a fonte oficial de Concept Art, direção de arte e revisões visuais
 |---|---|
 | `Concept Personagens` | Dominik Szoboszlai P07, Joey Ramone (dois designs com o mesmo título), Michael Myers, Homem sem Nome, Michael Jordan, Sonic, Johnny Lawrence e Karl Marx. |
 | `Concept Personagens/Versões anteriores` | John Cena P09, Michael Myers P08, Johnny Lawrence, Batman — Revisão visual, Homem-Aranha — Revisão visual e Revisão visual Szoboszlai. |
-| `Concept Veículos` | Nenhum item listado. |
-| `Concept Pistas` | Nenhum item listado. |
+| `Concept Veículos` | 20 pranchas R01 de turnaround e pilotagem em revisão. |
+| `Concept Pistas` | 10 pranchas R01 de circuito em revisão. |
 
 Antes de criar ou adaptar um personagem, veículo ou pista, leia o manifesto e abra a pasta da categoria no Canva. Use `list-folder-items` no conector e abra o design correspondente para confirmar a versão, inclusive quando houver títulos iguais. Use `Versões anteriores` para comparar revisões ou recuperar uma versão solicitada. A presença no catálogo indica disponibilidade como referência e a aprovação para produção deve ser registrada no brief. Quando o conector estiver indisponível, use a pasta no editor Canva com a conta conectada ou uma referência aprovada já exportada. Registre no brief quando a versão atual ficar sem confirmação.
 

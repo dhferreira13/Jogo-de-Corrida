@@ -72,13 +72,225 @@
       "nome": "Concept Veículos",
       "destino_asset": "assets/drive/Carros/",
       "destino_referencia": "assets/drive/Concept/",
-      "designs": []
+      "designs": [
+        {
+          "titulo": "p01-trilho-seco-turnaround-r01",
+          "codigo_roster": "P01",
+          "revisao": "R01",
+          "papel": "turnaround",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p01-trilho-seco-pilotagem-r01",
+          "codigo_roster": "P01",
+          "revisao": "R01",
+          "papel": "pilotagem",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p02-vetor-nulo-turnaround-r01",
+          "codigo_roster": "P02",
+          "revisao": "R01",
+          "papel": "turnaround",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p02-vetor-nulo-pilotagem-r01",
+          "codigo_roster": "P02",
+          "revisao": "R01",
+          "papel": "pilotagem",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p03-vigilia-turnaround-r01",
+          "codigo_roster": "P03",
+          "revisao": "R01",
+          "papel": "turnaround",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p03-vigilia-pilotagem-r01",
+          "codigo_roster": "P03",
+          "revisao": "R01",
+          "papel": "pilotagem",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p04-faixa-alta-turnaround-r01",
+          "codigo_roster": "P04",
+          "revisao": "R01",
+          "papel": "turnaround",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p04-faixa-alta-pilotagem-r01",
+          "codigo_roster": "P04",
+          "revisao": "R01",
+          "papel": "pilotagem",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p05-ruido-77-turnaround-r01",
+          "codigo_roster": "P05",
+          "revisao": "R01",
+          "papel": "turnaround",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p05-ruido-77-pilotagem-r01",
+          "codigo_roster": "P05",
+          "revisao": "R01",
+          "papel": "pilotagem",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p06-passe-longo-turnaround-r01",
+          "codigo_roster": "P06",
+          "revisao": "R01",
+          "papel": "turnaround",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p06-passe-longo-pilotagem-r01",
+          "codigo_roster": "P06",
+          "revisao": "R01",
+          "papel": "pilotagem",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p07-vespera-31-turnaround-r01",
+          "codigo_roster": "P07",
+          "revisao": "R01",
+          "papel": "turnaround",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p07-vespera-31-pilotagem-r01",
+          "codigo_roster": "P07",
+          "revisao": "R01",
+          "papel": "pilotagem",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p08-rajada-azul-turnaround-r01",
+          "codigo_roster": "P08",
+          "revisao": "R01",
+          "papel": "turnaround",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p08-rajada-azul-pilotagem-r01",
+          "codigo_roster": "P08",
+          "revisao": "R01",
+          "papel": "pilotagem",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p09-ultimo-quarto-turnaround-r01",
+          "codigo_roster": "P09",
+          "revisao": "R01",
+          "papel": "turnaround",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p09-ultimo-quarto-pilotagem-r01",
+          "codigo_roster": "P09",
+          "revisao": "R01",
+          "papel": "pilotagem",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p10-prensa-48-turnaround-r01",
+          "codigo_roster": "P10",
+          "revisao": "R01",
+          "papel": "turnaround",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p10-prensa-48-pilotagem-r01",
+          "codigo_roster": "P10",
+          "revisao": "R01",
+          "papel": "pilotagem",
+          "estado": "em_revisao"
+        }
+      ]
     },
     {
       "nome": "Concept Pistas",
       "destino_asset": "assets/drive/Pistas/",
       "destino_referencia": "assets/drive/Concept/",
-      "designs": []
+      "designs": [
+        {
+          "titulo": "p01-desfiladeiro-salitre-pista-r01",
+          "codigo_roster": "P01",
+          "revisao": "R01",
+          "papel": "pista",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p02-anel-de-latencia-pista-r01",
+          "codigo_roster": "P02",
+          "revisao": "R01",
+          "papel": "pista",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p03-cais-da-vigilia-pista-r01",
+          "codigo_roster": "P03",
+          "revisao": "R01",
+          "papel": "pista",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p04-volta-do-tatame-pista-r01",
+          "codigo_roster": "P04",
+          "revisao": "R01",
+          "papel": "pista",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p05-quarteirao-do-ruido-pista-r01",
+          "codigo_roster": "P05",
+          "revisao": "R01",
+          "papel": "pista",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p06-volta-da-meia-lua-pista-r01",
+          "codigo_roster": "P06",
+          "revisao": "R01",
+          "papel": "pista",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p07-alameda-da-vespera-pista-r01",
+          "codigo_roster": "P07",
+          "revisao": "R01",
+          "papel": "pista",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p08-falesias-do-vento-pista-r01",
+          "codigo_roster": "P08",
+          "revisao": "R01",
+          "papel": "pista",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p09-anel-do-garrafao-pista-r01",
+          "codigo_roster": "P09",
+          "revisao": "R01",
+          "papel": "pista",
+          "estado": "em_revisao"
+        },
+        {
+          "titulo": "p10-volta-da-fundicao-pista-r01",
+          "codigo_roster": "P10",
+          "revisao": "R01",
+          "papel": "pista",
+          "estado": "em_revisao"
+        }
+      ]
     }
   ]
 }
