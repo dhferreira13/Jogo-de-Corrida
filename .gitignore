@@ -1,0 +1,28 @@
+# Credenciais, preferências locais e arquivos temporários
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.ppk
+rclone.conf
+credentials.json
+secrets.json
+sync.log
+/ops/drive.filters.md5
+RCLONE_TEST
+._sync-backup/
+*.tmp
+~$*
+Thumbs.db
+Desktop.ini
+
+# Dependências e saídas locais
+node_modules/
+/build/
+/dist/
+/Library/
+/Temp/
+/.godot/
