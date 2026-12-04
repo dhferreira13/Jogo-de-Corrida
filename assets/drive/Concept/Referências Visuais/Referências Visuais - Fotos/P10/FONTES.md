@@ -7,3 +7,6 @@ Uso como estudo visual. As cópias JPEG foram reduzidas a 640 px. A ficha de ori
 - **p10-pista-03** · torre soviética e composição vertical · [Moscow State University, Main building, Moscow, Russia.jpg](https://commons.wikimedia.org/wiki/File:Moscow_State_University,_Main_building,_Moscow,_Russia.jpg) · Vyacheslav Argenberg · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
 - **p10-pista-04** · pórtico chinês e telhado cerâmico · [Tiananmen Gate.jpg](https://commons.wikimedia.org/wiki/File:Tiananmen_Gate.jpg) · Rabs003 · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
 - **p10-pista-05** · fachada de Havana e escala de praça · [Capitolio Nacional y Gran Teatro de La Habana, Cuba.jpg](https://commons.wikimedia.org/wiki/File:Capitolio_Nacional_y_Gran_Teatro_de_La_Habana,_Cuba.jpg) · Tacorontey · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+
+Conceito do personagem e assets históricos: [pasta Karl Marx](<../../../../Personagens/Karl Marx/>).
+Revise também a subpasta `Concept visual` do personagem quando disponível.
